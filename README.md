@@ -28,4 +28,4 @@
 
 1. 包内《使用说明 Mac》对应 macOS 14 及以上的 Mousecape SwiftUI。已安装的直接打开；首次使用可双击「下载 Mousecape」，下载后解压，将应用拖入「应用程序」。[Mousecape 作者发布页](https://github.com/sdmj76/Mousecape-swiftUI/releases/tag/Swift_v1.2.0)
 2. 将「主题文件」里的「牛马奶蛙·马上改.cape」拖入 Mousecape，选中主题并点 **Apply**。在访达空白处检查箭头。首次授权请按《使用说明 Mac》操作。
-3. 在访达的「应用程序」中按住 Option 和 Command，将 Mousecape 拖到桌面创建替身，再把替身命名为「上班奶蛙指针」。要恢复系统指针，在 Mousecape 内按 Command + R。
+3. 双击「创建桌面快捷方式.command」。以后双击桌面上的「上班奶蛙指针」即可打开 Mousecape。如果要手动创建，在访达的「应用程序」中按住 Option 和 Command，将 Mousecape 拖到桌面，再给替身命名。要恢复系统指针，在 Mousecape 内按 Command + R。
